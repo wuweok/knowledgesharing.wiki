@@ -11,11 +11,11 @@
 * Final
 * * 在OnShow函数中更新数据
 * * 引入flag，用来标记数据是否需要更新。 在navigateBack之前，调用下面代码，设置flag的值。
-           let page = getCurrentPages();
-           let prevPage = page[page.length - 2];
-           prevPage.setData({
-             needUpdate：true
-           });
-           wx.navigateBack({
-             delta:1
-           })
+>            let page = getCurrentPages();
+>            let prevPage = page[page.length - 2];
+>            prevPage.setData({
+>              needUpdate：true
+>            });
+>            wx.navigateBack({
+>              delta:1
+>            })
