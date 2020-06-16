@@ -9,8 +9,8 @@
 ** 拿小程序来说，CDN 5GB是免费的， 25GB就需要30块钱. 对于商品详情页面，每个页面有图片少则200K， 多则2M，如果日活5000，有人多调用一次。及时200K，也会消耗1GB流量。 
 ** 图片不是会缓存吗？ 是的图片可以缓存， 如果按20K算，一天就200M，一个月也会消耗6GB。
 * Final
-* * 在OnShow函数中更新数据
-* * 引入flag，用来标记数据是否需要更新。 在navigateBack之前，调用下面代码，设置flag的值。
+**在OnShow函数中更新数据
+**引入flag，用来标记数据是否需要更新。 在navigateBack之前，调用下面代码，设置flag的值。
 >            let page = getCurrentPages();
 >            let prevPage = page[page.length - 2];
 >            prevPage.setData({
